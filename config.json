@@ -6,9 +6,10 @@
     "fiat_display_currency": "USD",
     "dry_run": true,
     "dry_run_wallet": 1000,
-    "cancel_open_orders_on_exit": false,
+    "cancel_open_orders_on_exit": true,
     "trading_mode": "spot",
     "timeframe": "5m",
+    "strategy": "JiaUltimateStrategy",
     "minimal_roi": {
         "60": 0.01,
         "30": 0.02,
@@ -52,7 +53,10 @@
     },
     "pairlists": [
         {
-            "method": "TestPairList"
+            "method": "StaticPairList"
+        },
+        {
+            "method": "JiaPairList"
         }
     ],
     "bot_name": "Jia_Global_Hunter",
